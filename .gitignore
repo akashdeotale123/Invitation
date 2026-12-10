@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output & TypeScript incremental info
+dist/
+tsconfig.tsbuildinfo
+
+# Local env & logs
+.env
+.env.local
+.env.*.local
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
