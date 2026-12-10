@@ -67,7 +67,7 @@ export const invitation: InvitationConfig = {
     },
   ],
   venue: {
-    name: 'The Ivory Grand Ballroom',
+    name: 'Vithu Mauli Mangal Karyalay',
     address: '12 Lakeview Road, Near Central Park, Bengaluru, Karnataka 560001',
     mapEmbedUrl:
       'https://www.google.com/maps?q=Bengaluru%20Central%20Park&output=embed',
